@@ -1,0 +1,47 @@
+13:13:44 | INFO    | >>> SENARYO 1: NORMAL İRİS PCA İŞLEM AKIŞI BAŞLIYOR <<<
+13:13:44 | INFO    | [GİRİŞ] 'load_and_inspect_data' metodu çağrıldı.
+13:13:44 | INFO    | --- İRİS VERİ SETİ KAPSAM ÖZETİ ---
+13:13:44 | INFO    | Toplam Örnek (Satır) Sayısı : 150
+13:13:44 | INFO    | Özellik (Sütun) Sayısı      : 4
+13:13:44 | INFO    | Özellik İsimleri            : ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
+13:13:44 | INFO    | Hedef Sınıflar (Türler)     : [np.str_('setosa'), np.str_('versicolor'), np.str_('virginica')] (Her birinden 50 örnek)
+13:13:44 | INFO    | Eksik Veri (Null) Sayısı    : 0
+13:13:44 | INFO    | [ÇIKIŞ] 'load_and_inspect_data' metodu başarıyla tamamlandı.
+13:13:44 | INFO    | [METRİK] load_and_inspect_data -> Süre: 4.388 ms | Bellek Artışı: 79.68 KB
+13:13:44 | INFO    | [GİRİŞ] 'preprocess_data' metodu çağrıldı.
+13:13:44 | INFO    | [DOĞRULAMA] 'preprocess_data' için veri kontrolleri geçti.
+13:13:44 | INFO    | Ön işleme tamamlandı. Yeni ortalama: -0.0000, Std Sapma: 1.0000
+13:13:44 | INFO    | [ÇIKIŞ] 'preprocess_data' metodu başarıyla tamamlandı.
+13:13:44 | INFO    | [METRİK] preprocess_data -> Süre: 3.647 ms | Bellek Artışı: 82.83 KB
+13:13:44 | INFO    | [GİRİŞ] 'apply_pca' metodu çağrıldı.
+13:13:44 | INFO    | [DOĞRULAMA] 'apply_pca' için veri kontrolleri geçti.
+13:13:44 | INFO    | --- PCA ANALİZ SONUÇLARI ---
+13:13:44 | INFO    | PC1 Açıklanan Varyans Oranı : %72.96 (Özdeğer: 2.9381)
+13:13:44 | INFO    | PC2 Açıklanan Varyans Oranı : %22.85 (Özdeğer: 0.9202)
+13:13:44 | INFO    | Toplam Korunan Bilgi Oranı  : %95.81
+13:13:44 | INFO    | [ÇIKIŞ] 'apply_pca' metodu başarıyla tamamlandı.
+13:13:44 | INFO    | [METRİK] apply_pca -> Süre: 3.736 ms | Bellek Artışı: 20.89 KB
+13:13:44 | INFO    | [GİRİŞ] 'visualize_results' metodu çağrıldı.
+13:13:44 | INFO    | [DOĞRULAMA] 'visualize_results' için veri kontrolleri geçti.
+13:13:45 | INFO    | Görselleştirme grafiği 'iris_pca_sonuc.png' olarak kaydedildi.
+13:13:45 | INFO    | [ÇIKIŞ] 'visualize_results' metodu başarıyla tamamlandı.
+13:13:45 | INFO    | [METRİK] visualize_results -> Süre: 1017.174 ms | Bellek Artışı: 1870.16 KB
+13:13:45 | INFO    | 
+13:13:45 | INFO    | >>> SENARYO 2: AOP VERİ DOĞRULAMA VE HATA YÖNETİMİ TESTİ <<<
+13:13:45 | INFO    | [GİRİŞ] 'preprocess_data' metodu çağrıldı.
+13:13:45 | ERROR   | [HATA YAKALANDI] preprocess_data -> ValueError: Veri Doğrulama Hatası (preprocess_data): Eksik (NaN) veya sonsuz değer var!
+13:13:45 | INFO    | Hatalı veri AOP katmanı tarafından güvenli şekilde engellendi.
+13:13:45 | INFO    | 
+13:13:45 | INFO    | =================================================================
+13:13:45 | INFO    | AOP PERFORMANS METRİKLERİ ÖZET RAPORU
+13:13:45 | INFO    | -----------------------------------------------------------------
+13:13:45 | INFO    | Metot Adı                  | Süre (ms)  | Bellek (KB) | Durum
+13:13:45 | INFO    | -----------------------------------------------------------------
+13:13:45 | INFO    | load_and_inspect_data      | 4.388      | 79.68       | BAŞARILI
+13:13:45 | INFO    | preprocess_data            | 3.647      | 82.83       | BAŞARILI
+13:13:45 | INFO    | apply_pca                  | 3.736      | 20.89       | BAŞARILI
+13:13:45 | INFO    | visualize_results          | 1017.174   | 1870.16     | BAŞARILI
+13:13:45 | INFO    | preprocess_data            | 0.302      | 0.00        | HATA
+13:13:45 | INFO    | -----------------------------------------------------------------
+13:13:45 | INFO    | Toplam Çağrı Sayısı: 5 | Toplam İşlem Süresi: 1029.247 ms
+13:13:45 | INFO    | =================================================================
